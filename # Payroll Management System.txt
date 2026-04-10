@@ -1,0 +1,31 @@
+# Payroll Management System
+
+# Input employee details
+emp_id = input("Enter Employee ID: ")
+name = input("Enter Employee Name: ")
+basic_salary = float(input("Enter Basic Salary: "))
+
+# Calculate allowances
+hra = 0.20 * basic_salary  # 20% HRA
+da = 0.10 * basic_salary   # 10% DA
+
+# Calculate deductions
+pf = 0.05 * basic_salary   # 5% PF
+tax = 0.08 * basic_salary  # 8% Tax
+
+total_deductions = pf + tax
+
+# Net salary calculation
+net_salary = basic_salary + hra + da - total_deductions
+
+# Display output
+print("\n----- Payroll Details -----")
+print("Employee ID:", emp_id)
+print("Employee Name:", name)
+print("Basic Salary:", basic_salary)
+print("HRA (20%):", hra)
+print("DA (10%):", da)
+print("PF (5%):", pf)
+print("Tax (8%):", tax)
+print("Total Deductions:", total_deductions)
+print("Net Salary:", net_salary)
